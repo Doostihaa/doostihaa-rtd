@@ -1,0 +1,6 @@
+site_name: Doostihaa Archive
+site_url: https://doostihaa.readthedocs.io/en/latest/
+theme:
+  name: readthedocs
+extra_css:
+  - stylesheets/rtl.css
