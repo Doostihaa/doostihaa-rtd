@@ -6,5 +6,4 @@
 
 ## آخرین مطالب ثبت‌شده
 
-- [دانلود سریال Belgravia: The Next Chapter 2024](posts/post-213438.md)
-- [دانلود فیلم مرده با دوبله فارسی Dead 2020](posts/post-131809.md)
+- [دانلود فیلم قلعه Fortress 2021](posts/post-154371.md)
