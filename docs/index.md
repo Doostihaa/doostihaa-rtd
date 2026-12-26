@@ -6,4 +6,5 @@
 
 ## آخرین مطالب ثبت‌شده
 
+- [دانلود فیلم برگزیدگان: سه پادشاه The Chosen: The Three Kings 2026](posts/post-258080.md)
 - [دانلود سریال ثمربخش Rewarding 2026](posts/post-258075.md)
