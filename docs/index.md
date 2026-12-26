@@ -6,5 +6,4 @@
 
 ## آخرین مطالب ثبت‌شده
 
-- [دانلود کارتون Puffin Rock and the New Friends 2023](posts/post-207837.md)
-- [دانلود مستند لیورپول: وعده کلوپ با روایت عادل فردوسی پور](posts/post-126480.md)
+- [دانلود سریال چهار فصل The Four Seasons 2025](posts/post-234960.md)
