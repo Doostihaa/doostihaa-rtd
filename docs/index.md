@@ -6,5 +6,4 @@
 
 ## آخرین مطالب ثبت‌شده
 
-- [دانلود انیمیشن لگو وان پیس LEGO One Piece 2026](posts/post-128677.md)
-- [دانلود سریال میل به جنایت A Taste for Murder 2026](posts/post-47116.md)
+- [دانلود سریال خواهران اسپنسر The Spencer Sisters 2023](posts/post-203026.md)
