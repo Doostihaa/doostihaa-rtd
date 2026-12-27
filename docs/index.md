@@ -6,5 +6,4 @@
 
 ## آخرین مطالب ثبت‌شده
 
-- [دانلود فیلم نارویک Narvik 2022](posts/post-184192.md)
-- [دانلود فیلم صحنه زنی با کیفیت عالی Full HD](posts/post-155220.md)
+- [دانلود انیمیشن The Bad Guys: A Very Bad Holiday 2023](posts/post-205284.md)
