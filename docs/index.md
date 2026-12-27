@@ -6,5 +6,4 @@
 
 ## آخرین مطالب ثبت‌شده
 
-- [دانلود سریال وراثت Succession 2018-2023](posts/post-150623.md)
-- [دانلود مستند تبانی: کمدی فوتبال Fixed: A Football Comedy 2020](posts/post-140558.md)
+- [دانلود فیلم جات Jaat 2025](posts/post-237807.md)
