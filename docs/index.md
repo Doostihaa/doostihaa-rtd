@@ -6,5 +6,4 @@
 
 ## آخرین مطالب ثبت‌شده
 
-- [دانلود انیمیشن The Bad Guys: A Very Bad Holiday 2023](posts/post-205284.md)
-- [دانلود فیلم حفار Digger 2026](posts/post-127402.md)
+- [دانلود سریال وراثت Succession 2018-2023](posts/post-150623.md)
